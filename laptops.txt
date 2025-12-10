@@ -1,0 +1,8 @@
+1.Dell,Inspiron,Intel i7-10750H,32GB,1TB,NVIDIA GTX 4050,150000,90
+2.Dell,XPS 13 9310,Intel Core i7-1185G7,16 GB,512 GB,Intel Iris Xe,120000,6
+3.Apple,MacBook Air M2,Apple M2 Chip,8 GB,256 GB,8-core GPU,148000,3
+4.HP,Spectre x360,Intel Core i7-1165G7,16 GB,512 GB,Intel Iris Xe,125000,12
+5.Lenovo,ThinkPad X1 Carbon,Intel Core i7-1165G7,16 GB,512 GB,Intel Iris Xe,130000,8
+6.Asus,ROG Zephyrus G14,AMD Ryzen 9 6900HS,16 GB,1 TB,NVIDIA RTX 3060,150000,6
+7.Samsung,Galaxy Book2,Intel Core i5-1135G7,8 GB,256 GB,Intel Iris Xe,75000,8
+8.HP Envy,x360,AMD Ryzen 7 5800H,16 GB,1 TB,AMD Radeon Graphics,110000,9
